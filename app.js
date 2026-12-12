@@ -13,9 +13,9 @@
  * Leave both empty to stay in local preview/mock mode.
  */
 const FORM_CONFIG = {
-  contactFormspreeUrl: "", // e.g. "https://formspree.io/f/your_id"
-  dropAlertFormspreeUrl: "", // e.g. "https://formspree.io/f/your_id" (can reuse the same one)
-  web3formsKey: "" // e.g. "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  contactFormspreeUrl: "",
+  dropAlertFormspreeUrl: "",
+  web3formsKey: "b2041721-c593-4921-bcc0-6e87a7b3bc1a"
 };
 
 /**

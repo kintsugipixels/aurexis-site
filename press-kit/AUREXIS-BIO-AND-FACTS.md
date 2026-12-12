@@ -4,10 +4,11 @@
 **Genre:** 8-Bit Trap / Glitch Trap / Chiptune Electronic
 **Concept:** Digital Kintsugi — fractured arcade signals mended in molten gold
 **Artist Type:** AI-Synthesized Virtual Singer (Human-Directed Project)
-**Creator / Direction:** [Your Name / Alias]
-**Location:** [City, Country]
+**Creator / Direction:** Artemis
 **Website:** https://kintsugipixels.github.io/aurexis-site/
-**Press & Sync Contact:** [booking@yourdomain.com]
+**Press & Sync Contact:** kintsugipixels@gmail.com
+**Spotify:** https://open.spotify.com/artist/0XMwLslNqFAoekbj6LinSJ?si=ustHC1YhRn2OxRByRIFwvw
+**YouTube:** https://www.youtube.com/@Iluminary-aurexis
 
 ---
 
@@ -19,7 +20,7 @@ Aurexis is a human-directed AI vocalist fusing 8-bit chiptune nostalgia, heavy g
 
 ## STANDARD PRESS BIO (120 Words — Editorial & Industry)
 
-Born from corrupted arcade ROMs and subterranean 808 fractures, Aurexis is an AI-synthesized virtual singer and 8-bit trap project directed by [Your Name / Alias]. Guided by the ethos of *kintsugi* — the Japanese art of repairing broken pottery with gold — Aurexis treats digital glitches, bitcrushed artifacts, and vocal stutters not as flaws to patch over, but as signature armor.
+Born from corrupted arcade ROMs and subterranean 808 fractures, Aurexis is an AI-synthesized virtual singer and 8-bit trap project directed by Artemis. Guided by the ethos of *kintsugi* — the Japanese art of repairing broken pottery with gold — Aurexis treats digital glitches, bitcrushed artifacts, and vocal stutters not as flaws to patch over, but as signature armor.
 
 Colliding nostalgic Game Boy pulse waves with distorted trap drums and razor-sharp hi-hat rolls, Aurexis's debut project *KINTSUGI 808 EP* pairs bold retro-arcade aesthetics with modern electronic energy. Designed from the ground up as a cohesive audiovisual world, Aurexis is tailored for streaming listeners, gaming culture, sync licensing, and virtual live performances.
 
@@ -30,7 +31,7 @@ Colliding nostalgic Game Boy pulse waves with distorted trap drums and razor-sha
 Aurexis is transparently an **AI-generated virtual artist directed by a human creator**:
 - **Audio & Vocals:** AI-synthesized vocals and instrumentals generated under human prompting, lyrical writing/editing, arrangement selection, and curation.
 - **Visuals & Character Design:** AI-assisted character sheets, cover art, and promo visuals guided by human art direction.
-- **Creative Ownership:** Concept, lore, brand identity, curation, and licensing decisions are 100% human-led by [Your Name / Alias].
+- **Creative Ownership:** Concept, lore, brand identity, curation, and licensing decisions are 100% human-led by Artemis.
 
 ---
 
