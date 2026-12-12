@@ -54,7 +54,7 @@
         <a href="#lore">LORE</a>
         <a href="#visuals">VISUALS</a>
         <a href="#creator">CREATOR</a>
-        <a href="#press">PRESS &amp; CONTACT</a>
+        <a href="#press">CONTACT</a>
       </nav>
 
       <div class="header-controls">
@@ -76,7 +76,7 @@
       <a href="#lore">02 // LORE</a>
       <a href="#visuals">03 // VISUALS</a>
       <a href="#creator">04 // CREATOR &amp; AI</a>
-      <a href="#press">05 // PRESS &amp; CONTACT</a>
+      <a href="#press">05 // CONTACT</a>
     </nav>
   </header>
 
@@ -105,22 +105,22 @@
               <span class="btn-icon">&#9654;</span> PLAY LATEST
             </button>
             <a href="#press" class="btn-arcade btn-outline">
-              PRESS &amp; BOOKING
+              CONTACT
             </a>
           </div>
 
           <div class="hero-telemetry">
             <div class="telemetry-item">
-              <span class="telemetry-label">LATEST DROP</span>
-              <span class="telemetry-val text-gold">KINTSUGI 808 EP</span>
+              <span class="telemetry-label">FEATURED TRACK</span>
+              <span class="telemetry-val text-gold">MY ONLY PARTNER</span>
             </div>
             <div class="telemetry-item">
               <span class="telemetry-label">SIGNAL</span>
-              <span class="telemetry-val text-cyan">8-BIT // 142 BPM</span>
+              <span class="telemetry-val text-cyan">8-BIT // GLITCH TRAP</span>
             </div>
             <div class="telemetry-item">
               <span class="telemetry-label">STATUS</span>
-              <span class="telemetry-val text-violet">OPEN FOR SYNC</span>
+              <span class="telemetry-val text-violet">STREAMING NOW</span>
             </div>
           </div>
         </div>
@@ -168,7 +168,7 @@
             <h2 class="section-title">DISCOGRAPHY &amp; PLAYER</h2>
           </div>
           <p class="section-note">
-            MOCK PREVIEW DECK &mdash; DROP REAL MP3/WAV FILES INTO <code>app.js</code> ANYTIME
+            OFFICIAL RELEASES // LIVE 8-BIT FREQUENCY VISUALIZER
           </p>
         </div>
 
@@ -176,28 +176,28 @@
           <!-- Left: Now Playing Deck + Visualizer -->
           <div class="player-deck">
             <div class="deck-top">
-              <div class="cover-box">
-                <img id="playerCover" src="assets/cover-kintsugi-808.jpg" alt="Current track cover art" />
-                <div class="cover-badge" id="playerReleaseBadge">EP</div>
+              <div class="cover-box" id="playerCoverBox">
+                <img id="playerCover" src="assets/cover-my-only-partner.jpg" alt="Current track cover art" />
+                <div class="cover-badge" id="playerReleaseBadge">SINGLE</div>
               </div>
 
               <div class="track-meta">
-                <span class="meta-status" id="playerStatus">STANDBY // PRESS PLAY</span>
-                <h3 class="track-title" id="playerTitle">GOLDEN FRACTURE (INTRO)</h3>
-                <p class="track-sub" id="playerAlbum">KINTSUGI 808 EP &bull; 142 BPM &bull; F# MINOR</p>
+                <span class="meta-status" id="playerStatus">READY // PRESS PLAY</span>
+                <h3 class="track-title" id="playerTitle">MY ONLY PARTNER</h3>
+                <p class="track-sub" id="playerAlbum">SINGLE // OUT NOW &bull; 04:08</p>
                 <div class="track-tags" id="playerTags">
-                  <span class="chip chip-gold">8-BIT TRAP</span>
-                  <span class="chip chip-cyan">GLITCH</span>
+                  <span class="chip chip-gold">GLITCH TRAP</span>
+                  <span class="chip chip-cyan">808</span>
                 </div>
               </div>
             </div>
 
             <!-- 8-Bit Animated Canvas Visualizer -->
             <div class="visualizer-wrap">
-              <canvas id="visualizerCanvas" width="600" height="110" aria-label="8-bit audio spectrum visualizer"></canvas>
+              <canvas id="visualizerCanvas" width="600" height="110" aria-label="Live 8-bit audio spectrum visualizer"></canvas>
               <div class="visualizer-label">
-                <span>SPECTRUM // 8-BIT ANALYZER</span>
-                <span id="vizModeLabel">IDLE</span>
+                <span>SPECTRUM // LIVE FFT ANALYZER</span>
+                <span id="vizModeLabel">STANDBY</span>
               </div>
             </div>
 
@@ -217,7 +217,7 @@
                 <div id="progressFill" class="progress-fill"></div>
                 <div id="progressKnob" class="progress-knob"></div>
               </div>
-              <span class="timecode" id="totalTime">02:44</span>
+              <span class="timecode" id="totalTime">04:08</span>
             </div>
 
             <!-- Arcade Transport Controls -->
@@ -231,17 +231,32 @@
                 <button id="nextBtn" class="btn-ctrl" type="button" title="Next track">&#9654;&#9654;</button>
                 <button id="repeatBtn" class="btn-ctrl" type="button" title="Repeat track" aria-pressed="false">RPT</button>
               </div>
-              <div class="deck-hint">
-                <span class="chip chip-violet">VISUAL PREVIEW MODE</span>
+              <div class="transport-extras">
+                <div class="volume-control" title="Volume">
+                  <button id="muteBtn" class="btn-ctrl btn-vol" type="button" aria-label="Mute or unmute" aria-pressed="false">VOL</button>
+                  <input id="volumeSlider" class="volume-slider" type="range" min="0" max="1" step="0.02" value="0.85" aria-label="Volume level" />
+                </div>
+                <button id="lyricsToggleBtn" class="btn-ctrl" type="button" aria-expanded="false" aria-controls="lyricsDrawer">
+                  LYRICS
+                </button>
               </div>
+            </div>
+
+            <!-- Collapsible Lyrics Drawer -->
+            <div id="lyricsDrawer" class="lyrics-drawer" hidden>
+              <div class="lyrics-head">
+                <span id="lyricsTrackTitle" class="text-gold">LYRICS // MY ONLY PARTNER</span>
+                <button id="lyricsCloseBtn" class="btn-mini" type="button">CLOSE [X]</button>
+              </div>
+              <div id="lyricsContent" class="lyrics-content"></div>
             </div>
           </div>
 
           <!-- Right: Tracklist -->
           <div class="playlist-panel">
             <div class="playlist-head">
-              <span>TRACKLIST // 05 LOADED</span>
-              <span class="text-gold">KINTSUGI_808</span>
+              <span>TRACKLIST // 02 SINGLES</span>
+              <span class="text-gold">OUT NOW</span>
             </div>
             <ul id="trackList" class="track-list" role="listbox" aria-label="Aurexis tracklist">
               <!-- Populated by app.js -->
@@ -261,8 +276,8 @@
         <!-- Drop Alerts Fan Waitlist -->
         <div class="drop-alert-bar kintsugi-frame">
           <div class="drop-alert-copy">
-            <span class="drop-kicker text-gold">DROP ALERTS // FIRST RELEASE WAITLIST</span>
-            <p class="drop-desc">Get pinged the moment <strong>KINTSUGI 808 EP</strong> and real audio drops go live.</p>
+            <span class="drop-kicker text-gold">DROP ALERTS // NEW RELEASE LIST</span>
+            <p class="drop-desc">Get pinged the moment new <strong>Aurexis</strong> singles, visuals, and drops go live.</p>
           </div>
           <form id="dropAlertForm" class="drop-alert-form" novalidate>
             <label for="dropEmail" class="sr-only">Email address for drop alerts</label>
@@ -291,7 +306,7 @@
             <span class="section-kicker">02 // MEMORY ARCHIVE</span>
             <h2 class="section-title">ABOUT &amp; LORE</h2>
           </div>
-          <p class="section-note">PLACEHOLDER STORY &mdash; CUSTOMIZE IN <code>index.html</code></p>
+          <p class="section-note">DIGITAL KINTSUGI // SIGNAL ORIGIN</p>
         </div>
 
         <div class="lore-grid">
@@ -460,39 +475,39 @@
             </figcaption>
           </figure>
 
-          <!-- EP Cover -->
-          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-kintsugi-808.jpg" data-lightbox-title="KINTSUGI 808 EP // COVER ART" data-lightbox-caption="Shattered obsidian cartridge and vinyl disc fused with molten gold seams.">
+          <!-- Artwork: My Only Partner -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-my-only-partner.jpg" data-lightbox-title="MY ONLY PARTNER // OFFICIAL SINGLE ART" data-lightbox-caption="Official pixel-art single cover for Aurexis's release 'My Only Partner'.">
             <div class="gallery-img-wrap">
-              <img src="assets/cover-kintsugi-808.jpg" alt="Kintsugi 808 EP cover art" loading="lazy" />
-              <span class="gallery-badge badge-gold">EP COVER</span>
+              <img src="assets/cover-my-only-partner.jpg" alt="My Only Partner official single cover art" loading="lazy" />
+              <span class="gallery-badge badge-gold">SINGLE COVER</span>
             </div>
             <figcaption class="gallery-cap">
-              <span class="cap-title">KINTSUGI 808 EP</span>
-              <span class="cap-meta">RELEASE ART</span>
+              <span class="cap-title">MY ONLY PARTNER</span>
+              <span class="cap-meta">OFFICIAL COVER</span>
             </figcaption>
           </figure>
 
-          <!-- Single Cover 1 -->
-          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-bitcrushed-gold.jpg" data-lightbox-title="BITCRUSHED HEIRLOOM // SINGLE ART" data-lightbox-caption="Aurexis's signature mint chiptune handheld repaired with liquid gold veins.">
+          <!-- Artwork: Winter Static -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-winter-static.jpg" data-lightbox-title="WINTER STATIC // OFFICIAL SINGLE ART" data-lightbox-caption="Official pixel-art single cover for Aurexis's release 'Winter Static'.">
             <div class="gallery-img-wrap">
-              <img src="assets/cover-bitcrushed-gold.jpg" alt="Bitcrushed Heirloom single cover art" loading="lazy" />
-              <span class="gallery-badge badge-violet">SINGLE ART</span>
+              <img src="assets/cover-winter-static.jpg" alt="Winter Static official single cover art" loading="lazy" />
+              <span class="gallery-badge badge-violet">SINGLE COVER</span>
             </div>
             <figcaption class="gallery-cap">
-              <span class="cap-title">BITCRUSHED HEIRLOOM</span>
-              <span class="cap-meta">SINGLE COVER</span>
+              <span class="cap-title">WINTER STATIC</span>
+              <span class="cap-meta">OFFICIAL COVER</span>
             </figcaption>
           </figure>
 
-          <!-- Single Cover 2 -->
-          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-golden-fracture.jpg" data-lightbox-title="404 PORCELAIN // SINGLE ART" data-lightbox-caption="Cracked obsidian CRT display mended in molten gold, radiating an 8-bit waveform.">
+          <!-- Concept Artwork: CRT Fracture -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-golden-fracture.jpg" data-lightbox-title="CRT FRACTURE // CONCEPT ART" data-lightbox-caption="Cracked obsidian CRT display mended in molten gold, radiating an 8-bit waveform.">
             <div class="gallery-img-wrap">
-              <img src="assets/cover-golden-fracture.jpg" alt="404 Porcelain single cover art" loading="lazy" />
-              <span class="gallery-badge badge-cyan">SINGLE ART</span>
+              <img src="assets/cover-golden-fracture.jpg" alt="Cracked obsidian CRT display mended in molten gold" loading="lazy" />
+              <span class="gallery-badge badge-cyan">CONCEPT ART</span>
             </div>
             <figcaption class="gallery-cap">
-              <span class="cap-title">404 PORCELAIN</span>
-              <span class="cap-meta">SINGLE COVER</span>
+              <span class="cap-title">CRT FRACTURE</span>
+              <span class="cap-meta">VISUAL STUDY</span>
             </figcaption>
           </figure>
         </div>
@@ -615,7 +630,7 @@
             <span class="section-kicker">05 // INDUSTRY &amp; TRANSMISSIONS</span>
             <h2 class="section-title">PRESS KIT &amp; CONTACT</h2>
           </div>
-          <p class="section-note">FOR BOOKINGS, SYNC LICENSING, COLLABS &amp; PRESS</p>
+          <p class="section-note">FOR COLLABS, SYNC LICENSING, PRESS &amp; FAN MAIL</p>
         </div>
 
         <div class="press-grid">
@@ -647,8 +662,8 @@
 
               <div class="epk-stats">
                 <div class="epk-stat">
-                  <span class="epk-num text-gold">05</span>
-                  <span class="epk-lbl">DEMO TRACKS</span>
+                  <span class="epk-num text-gold">02</span>
+                  <span class="epk-lbl">OFFICIAL SINGLES</span>
                 </div>
                 <div class="epk-stat">
                   <span class="epk-num text-cyan">4K</span>
@@ -697,9 +712,8 @@
               <div class="form-row">
                 <label for="inquiryType">INQUIRY TYPE</label>
                 <select id="inquiryType" name="inquiryType" required>
-                  <option value="booking">BOOKING / VIRTUAL SHOW</option>
-                  <option value="sync">SYNC / GAME / BRAND LICENSING</option>
                   <option value="collab">MUSIC / PRODUCER COLLAB</option>
+                  <option value="sync">SYNC / GAME / BRAND LICENSING</option>
                   <option value="press">PRESS / INTERVIEW</option>
                   <option value="fan">FAN TRANSMISSION</option>
                 </select>
@@ -746,7 +760,7 @@
         <a href="#lore">LORE</a>
         <a href="#visuals">VISUALS</a>
         <a href="#creator">CREATOR</a>
-        <a href="#press">PRESS</a>
+        <a href="#press">CONTACT</a>
       </div>
 
       <div class="footer-socials">

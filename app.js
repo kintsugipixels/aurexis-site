@@ -19,88 +19,199 @@ const FORM_CONFIG = {
 };
 
 /**
- * TRACKLIST DATA
- * Visual-only mock player by default.
- * To hook up real audio later, add a file path to `audioUrl`
- * (e.g. "assets/audio/golden-fracture.mp3") and wire an HTML5 <audio> element.
+ * TRACKLIST DATA — Official Aurexis Singles
+ * Paste full lyrics inside each track's `lyrics` field anytime to show them in the player.
  */
 const TRACKS = [
   {
     id: 1,
     number: "01",
-    title: "GOLDEN FRACTURE (INTRO)",
-    release: "KINTSUGI 808 EP",
-    badge: "EP",
-    bpm: 142,
-    key: "F# MINOR",
-    durationSec: 164, // 02:44
-    cover: "assets/cover-kintsugi-808.jpg",
-    tags: ["8-BIT TRAP", "GLITCH", "KINTSUGI"],
-    audioUrl: null
+    title: "MY ONLY PARTNER",
+    release: "SINGLE // OUT NOW",
+    badge: "SINGLE",
+    durationSec: 248, // 04:08
+    cover: "assets/cover-my-only-partner.jpg",
+    tags: ["GLITCH TRAP", "808", "SINGLE"],
+    audioUrl: "assets/audio/my-only-partner.m4a",
+    lyrics: `[Intro]
+3:14 AM.
+Streetlight cutting through the blinds.
+
+[Verse 1]
+Shooting stars fall - only a shadow stands out in this mess,
+Hard to miss, like a woman in a bright yellow dress
+Standing dead center in a flower field -
+No cover at all, just a target out in the clear.
+I'm the monster welcoming the witching hour in,
+While harborin' the sun's warmth right under my skin.
+I devour every color of the rainbow -
+Reds, yellows, mostly shades of blue,
+Got no voice at all, still I hear every cue.
+
+[Pre-Chorus]
+Stars piled up at the base of my feet
+Like a mountain of dust -
+Then they blink out in a flash, gone into the rug.
+
+[Chorus]
+I cannot see them,
+But I know they're there -
+Answering louder than a whispered prayer.
+They are the monster that stabs me in the back,
+The only thing left keeping me intact,
+Cheering me on when I can't get out of bed -
+My shadow is the only partner living in my head.
+
+[Verse 2]
+Half-empty mug, clothes stacked in a heap,
+Clock ticking slow while the whole street sleeps.
+Screen light burning across my face,
+Staring at the ceiling in this cramped-up space.
+My shadow stretches tall across the bedroom wall -
+Knows every skeleton hiding in the closet,
+Every habit I bury when the lights go out.
+You'd think it would leave once the screen goes dim -
+Instead it just shifts.
+
+[Chorus]
+I cannot see them,
+But I know they're there -
+Answering louder than a whispered prayer.
+They are the monster that stabs me in the back,
+The only thing left keeping me intact,
+Cheering me on when I can't get out of bed -
+My shadow is the only partner living in my head.
+
+[Bridge]
+Yellow dress in the weeds.
+Clothes piled heavy on the floor.
+You trip me, you catch me -
+Just keep the static in check.
+
+[Final Chorus]
+I cannot see them,
+But I know they're there -
+Answering louder than a whispered prayer.
+They are the monster that stabs me in the back,
+The only thing left keeping me intact,
+Cheering me on when I can't get out of bed -
+My shadow is the only partner living in my head.
+
+[Outro]
+Reds. Yellows. Especially shades of blue.
+Screen goes black. Still stuck with you.`
   },
   {
     id: 2,
     number: "02",
-    title: "BITCRUSHED HEIRLOOM",
-    release: "SINGLE // 2026",
+    title: "WINTER STATIC",
+    release: "SINGLE // OUT NOW",
     badge: "SINGLE",
-    bpm: 148,
-    key: "D MINOR",
-    durationSec: 192, // 03:12
-    cover: "assets/cover-bitcrushed-gold.jpg",
-    tags: ["CHIPTUNE 808", "HARD TRAP"],
-    audioUrl: null
-  },
-  {
-    id: 3,
-    number: "03",
-    title: "MINT CARTRIDGE TEARS",
-    release: "KINTSUGI 808 EP",
-    badge: "EP",
-    bpm: 136,
-    key: "A MINOR",
-    durationSec: 178, // 02:58
-    cover: "assets/cover-bitcrushed-gold.jpg",
-    tags: ["MELODIC GLITCH", "LO-FI 8-BIT"],
-    audioUrl: null
-  },
-  {
-    id: 4,
-    number: "04",
-    title: "404 PORCELAIN",
-    release: "KINTSUGI 808 EP",
-    badge: "SINGLE",
-    bpm: 150,
-    key: "C# MINOR",
-    durationSec: 201, // 03:21
-    cover: "assets/cover-golden-fracture.jpg",
-    tags: ["DARK TRAP", "CRT GLITCH"],
-    audioUrl: null
-  },
-  {
-    id: 5,
-    number: "05",
-    title: "SEAM OF LIGHT (OUTRO)",
-    release: "KINTSUGI 808 EP",
-    badge: "EP",
-    bpm: 128,
-    key: "G MINOR",
-    durationSec: 155, // 02:35
-    cover: "assets/cover-kintsugi-808.jpg",
-    tags: ["AMBIENT 8-BIT", "GOLD SEAM"],
-    audioUrl: null
+    durationSec: 208, // 03:28
+    cover: "assets/cover-winter-static.jpg",
+    tags: ["CHIPTUNE TRAP", "STATIC", "8-BIT"],
+    audioUrl: "assets/audio/winter-static.m4a",
+    lyrics: `[Intro]
+May 2019, the cat slowly rose from their sleep
+Lying in bed, crying as the house didn't make a peep
+
+[Verse 1]
+From the island humid coast to the California coastal fog
+Following the love of her life, she was so thankful to God
+Never raised her voice, never asked for much
+Quiet little woman with a steady touch
+Garlic fried rice and a pot of warm lugaw
+Pandesal cooling on the counter by the stove
+Bingo ink daubers stacked beside her leather purse
+Quarters in the tray, waiting on a lucky burst
+
+[Pre-Chorus]
+Before the days where you made the hospital your home
+Before the quiet days where everything looked monochrome
+
+[Chorus]
+With the subtle static passing through a dim room
+I remember drowning in my own gloom
+You used to care for me when I was small
+Now I'm still figuring out how to stand at all
+Yeah, the mental image on our last real goodbye
+Saying I love you before you returned to the skies
+
+[Verse 2]
+Cousins had degrees and a steady nine-to-five
+I walked out of high school feeling small inside
+Thought I was a failure, couldn't hold a job down
+While everybody else seemed to stand on solid grounds
+I was out here typing essays while you laid right beside me
+Crying to my therapist on the phone, feeling so burnt out
+Measuring your doses while I ran behind on mine
+Even when the care team told the room to let me lead
+No license in my pocket, still gave you what you need
+Even at the end you had worried 'bout my name
+Wondering if I'd ever find a lane I could claim
+
+[Bridge]
+December 26 frozen in the cold
+Remembering the night when our last story was told
+Elisa held my fingers, voice steady and near
+Last time we spoke, last time we said I love you
+I always thought you'd live forever
+But here I am picking out your urn...
+
+[Chorus]
+With the static quiet passing through a dim room
+I remember drowning in my own gloom
+You used to care for me when I was small
+Now I'm still figuring out how to stand at all
+Yeah, the mental image on our last real goodbye
+Saying I love you before you returned to the skies
+
+[Outro]
+This house no longer feels the same
+Still trying to keep every promise that I made
+Not a single day goes by where I don't miss you`
   }
 ];
+
+/* ---------- Real HTML5 Audio & Web Audio FFT State ---------- */
+const audioEl = new Audio();
+audioEl.preload = "metadata";
+audioEl.crossOrigin = "anonymous";
+audioEl.volume = 0.85;
+
+let audioCtx = null;
+let analyser = null;
+let freqData = null;
+
+function initAudioAnalyser() {
+  if (audioCtx) {
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    return;
+  }
+  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextClass) return;
+  try {
+    audioCtx = new AudioContextClass();
+    analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 128;
+    analyser.smoothingTimeConstant = 0.78;
+    const source = audioCtx.createMediaElementSource(audioEl);
+    source.connect(analyser);
+    analyser.connect(audioCtx.destination);
+    freqData = new Uint8Array(analyser.frequencyBinCount);
+  } catch {
+    analyser = null;
+  }
+}
 
 /* ---------- Player State ---------- */
 let currentIndex = 0;
 let isPlaying = false;
 let isShuffle = false;
 let isRepeat = false;
-let elapsedSec = 0;
-let timerInterval = null;
 
 /* ---------- DOM References ---------- */
+const playerCoverBox = document.getElementById("playerCoverBox");
 const playerCover = document.getElementById("playerCover");
 const playerReleaseBadge = document.getElementById("playerReleaseBadge");
 const playerStatus = document.getElementById("playerStatus");
@@ -117,6 +228,13 @@ const prevBtn = document.getElementById("prevBtn");
 const nextBtn = document.getElementById("nextBtn");
 const shuffleBtn = document.getElementById("shuffleBtn");
 const repeatBtn = document.getElementById("repeatBtn");
+const muteBtn = document.getElementById("muteBtn");
+const volumeSlider = document.getElementById("volumeSlider");
+const lyricsToggleBtn = document.getElementById("lyricsToggleBtn");
+const lyricsDrawer = document.getElementById("lyricsDrawer");
+const lyricsTrackTitle = document.getElementById("lyricsTrackTitle");
+const lyricsContent = document.getElementById("lyricsContent");
+const lyricsCloseBtn = document.getElementById("lyricsCloseBtn");
 const trackListEl = document.getElementById("trackList");
 const vizModeLabel = document.getElementById("vizModeLabel");
 const heroPlayBtn = document.getElementById("heroPlayBtn");
@@ -141,7 +259,25 @@ function showToast(message) {
   }, 3200);
 }
 
-/* ---------- Render Playlist & Active Track ---------- */
+/* ---------- Render Playlist, Lyrics & Active Track ---------- */
+function renderLyrics(track) {
+  if (!lyricsTrackTitle || !lyricsContent) return;
+  lyricsTrackTitle.textContent = `LYRICS // ${track.title}`;
+  if (track.lyrics && track.lyrics.trim()) {
+    lyricsContent.classList.remove("lyrics-empty");
+    const escaped = track.lyrics
+      .trim()
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/^(\[[^\]]+\])$/gm, '<span class="lyrics-section-tag">$1</span>');
+    lyricsContent.innerHTML = escaped;
+  } else {
+    lyricsContent.classList.add("lyrics-empty");
+    lyricsContent.textContent = `Lyrics for "${track.title}" are coming soon.`;
+  }
+}
+
 function renderPlaylist() {
   trackListEl.innerHTML = "";
   TRACKS.forEach((track, index) => {
@@ -155,7 +291,7 @@ function renderPlaylist() {
       <span class="track-num">${index === currentIndex && isPlaying ? "▶" : track.number}</span>
       <div>
         <span class="track-row-title">${track.title}</span>
-        <span class="track-row-meta">${track.release} &bull; ${track.bpm} BPM</span>
+        <span class="track-row-meta">${track.release} &bull; ${track.tags[0]}</span>
       </div>
       <span class="track-dur">${formatTime(track.durationSec)}</span>
     `;
@@ -179,26 +315,38 @@ function renderPlaylist() {
   });
 }
 
+function getDuration() {
+  return Number.isFinite(audioEl.duration) && audioEl.duration > 0
+    ? audioEl.duration
+    : TRACKS[currentIndex].durationSec;
+}
+
 function updateProgressUI() {
-  const track = TRACKS[currentIndex];
-  const pct = Math.min(100, (elapsedSec / track.durationSec) * 100);
+  const duration = getDuration();
+  const current = audioEl.currentTime || 0;
+  const pct = Math.min(100, (current / duration) * 100);
   progressFill.style.width = `${pct}%`;
   progressKnob.style.left = `${pct}%`;
-  currentTimeEl.textContent = formatTime(elapsedSec);
-  totalTimeEl.textContent = formatTime(track.durationSec);
+  currentTimeEl.textContent = formatTime(current);
+  totalTimeEl.textContent = formatTime(duration);
   progressBar.setAttribute("aria-valuenow", String(Math.round(pct)));
 }
 
 function loadTrack(index, autoPlay = false) {
   currentIndex = (index + TRACKS.length) % TRACKS.length;
-  elapsedSec = 0;
   const track = TRACKS[currentIndex];
+
+  if (audioEl.getAttribute("data-src") !== track.audioUrl) {
+    audioEl.src = track.audioUrl;
+    audioEl.setAttribute("data-src", track.audioUrl);
+  }
+  audioEl.currentTime = 0;
 
   playerCover.src = track.cover;
   playerCover.alt = `${track.title} cover art`;
   playerReleaseBadge.textContent = track.badge;
   playerTitle.textContent = track.title;
-  playerAlbum.textContent = `${track.release} • ${track.bpm} BPM • ${track.key}`;
+  playerAlbum.textContent = `${track.release} • ${formatTime(track.durationSec)}`;
 
   playerTags.innerHTML = track.tags
     .map((tag, idx) => {
@@ -207,6 +355,7 @@ function loadTrack(index, autoPlay = false) {
     })
     .join("");
 
+  renderLyrics(track);
   updateProgressUI();
 
   if (autoPlay) {
@@ -216,35 +365,28 @@ function loadTrack(index, autoPlay = false) {
   }
 }
 
-function playTrack() {
-  isPlaying = true;
-  playPauseBtn.innerHTML = "&#10074;&#10074; PAUSE";
-  playerStatus.textContent = "NOW PLAYING // VISUAL MOCK";
-  vizModeLabel.textContent = `ACTIVE (${TRACKS[currentIndex].bpm} BPM)`;
-
-  clearInterval(timerInterval);
-  timerInterval = setInterval(() => {
-    elapsedSec += 0.25;
-    if (elapsedSec >= TRACKS[currentIndex].durationSec) {
-      if (isRepeat) {
-        elapsedSec = 0;
-      } else {
-        nextTrack(true);
-        return;
-      }
-    }
-    updateProgressUI();
-  }, 250);
-
-  renderPlaylist();
+async function playTrack() {
+  initAudioAnalyser();
+  try {
+    await audioEl.play();
+    isPlaying = true;
+    playPauseBtn.innerHTML = "&#10074;&#10074; PAUSE";
+    playerStatus.textContent = "NOW PLAYING // LIVE AUDIO";
+    vizModeLabel.textContent = "LIVE FFT";
+    if (playerCoverBox) playerCoverBox.classList.add("is-playing");
+    renderPlaylist();
+  } catch {
+    playerStatus.textContent = "CLICK PLAY TO START AUDIO";
+  }
 }
 
 function pauseTrack() {
+  audioEl.pause();
   isPlaying = false;
-  clearInterval(timerInterval);
   playPauseBtn.innerHTML = "&#9654; PLAY";
   playerStatus.textContent = "PAUSED // STANDBY";
-  vizModeLabel.textContent = "IDLE";
+  vizModeLabel.textContent = "STANDBY";
+  if (playerCoverBox) playerCoverBox.classList.remove("is-playing");
   renderPlaylist();
 }
 
@@ -261,13 +403,25 @@ function nextTrack(autoPlay = isPlaying) {
 }
 
 function prevTrack() {
-  if (elapsedSec > 4) {
-    elapsedSec = 0;
+  if (audioEl.currentTime > 4) {
+    audioEl.currentTime = 0;
     updateProgressUI();
   } else {
     loadTrack(currentIndex - 1, isPlaying);
   }
 }
+
+/* ---------- HTML5 Audio Events ---------- */
+audioEl.addEventListener("timeupdate", updateProgressUI);
+audioEl.addEventListener("loadedmetadata", updateProgressUI);
+audioEl.addEventListener("ended", () => {
+  if (isRepeat) {
+    audioEl.currentTime = 0;
+    playTrack();
+  } else {
+    nextTrack(true);
+  }
+});
 
 /* ---------- Player Event Listeners ---------- */
 playPauseBtn.addEventListener("click", () => {
@@ -290,20 +444,51 @@ repeatBtn.addEventListener("click", () => {
   repeatBtn.setAttribute("aria-pressed", String(isRepeat));
 });
 
+if (volumeSlider) {
+  volumeSlider.addEventListener("input", () => {
+    audioEl.volume = parseFloat(volumeSlider.value);
+    audioEl.muted = audioEl.volume === 0;
+    if (muteBtn) {
+      muteBtn.textContent = audioEl.muted ? "MUTE" : "VOL";
+      muteBtn.classList.toggle("active", audioEl.muted);
+    }
+  });
+}
+
+if (muteBtn) {
+  muteBtn.addEventListener("click", () => {
+    audioEl.muted = !audioEl.muted;
+    muteBtn.textContent = audioEl.muted ? "MUTE" : "VOL";
+    muteBtn.classList.toggle("active", audioEl.muted);
+    muteBtn.setAttribute("aria-pressed", String(audioEl.muted));
+  });
+}
+
+if (lyricsToggleBtn && lyricsDrawer) {
+  const toggleLyrics = (forceClose = false) => {
+    const willOpen = forceClose ? false : lyricsDrawer.hidden;
+    lyricsDrawer.hidden = !willOpen;
+    lyricsToggleBtn.classList.toggle("active", willOpen);
+    lyricsToggleBtn.setAttribute("aria-expanded", String(willOpen));
+  };
+  lyricsToggleBtn.addEventListener("click", () => toggleLyrics(false));
+  if (lyricsCloseBtn) lyricsCloseBtn.addEventListener("click", () => toggleLyrics(true));
+}
+
 progressBar.addEventListener("click", (e) => {
   const rect = progressBar.getBoundingClientRect();
   const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
-  elapsedSec = ratio * TRACKS[currentIndex].durationSec;
+  audioEl.currentTime = ratio * getDuration();
   updateProgressUI();
 });
 
 progressBar.addEventListener("keydown", (e) => {
   const step = 10;
   if (e.key === "ArrowRight") {
-    elapsedSec = Math.min(TRACKS[currentIndex].durationSec, elapsedSec + step);
+    audioEl.currentTime = Math.min(getDuration(), audioEl.currentTime + step);
     updateProgressUI();
   } else if (e.key === "ArrowLeft") {
-    elapsedSec = Math.max(0, elapsedSec - step);
+    audioEl.currentTime = Math.max(0, audioEl.currentTime - step);
     updateProgressUI();
   }
 });
@@ -316,7 +501,7 @@ if (heroPlayBtn) {
 }
 
 /* =========================================================
-   8-Bit Pixel Spectrum Visualizer (Canvas)
+   8-Bit Live Audio-Reactive Pixel Spectrum Visualizer
    ========================================================= */
 const canvas = document.getElementById("visualizerCanvas");
 const ctx = canvas.getContext("2d");
@@ -326,40 +511,43 @@ const peakCaps = new Array(BAR_COUNT).fill(8);
 let vizTick = 0;
 
 function drawVisualizer() {
-  vizTick += 0.08;
+  vizTick += 0.06;
   const w = canvas.width;
   const h = canvas.height;
   ctx.clearRect(0, 0, w, h);
 
   // Subtle horizontal pixel grid
-  ctx.fillStyle = "rgba(245, 197, 66, 0.06)";
+  ctx.fillStyle = "rgba(240, 194, 75, 0.06)";
   for (let y = 12; y < h; y += 14) {
     ctx.fillRect(0, y, w, 1);
   }
 
+  if (isPlaying && analyser && freqData) {
+    analyser.getByteFrequencyData(freqData);
+  }
+
   const gap = 5;
   const barW = Math.floor((w - gap * (BAR_COUNT + 1)) / BAR_COUNT);
-  const bpmFactor = (TRACKS[currentIndex].bpm || 140) / 140;
 
   for (let i = 0; i < BAR_COUNT; i++) {
     let target;
-    if (isPlaying) {
-      // Simulate punchy 808 sub on low bars + chiptune melody mid/highs
-      const beatPulse = Math.pow(Math.abs(Math.sin(vizTick * bpmFactor * 1.45)), 3);
-      const lowBoost = i < 6 ? beatPulse * 68 : 0;
-      const midWave = Math.sin(vizTick * 2.1 + i * 0.45) * 28 + 34;
-      const glitchSpike = Math.random() > 0.96 ? 26 : 0;
-      target = Math.min(h - 10, Math.max(10, lowBoost + midWave * (i < 6 ? 0.45 : 0.95) + glitchSpike));
+    if (isPlaying && analyser && freqData) {
+      // Map 32 bars across the active lower-to-upper frequency bins
+      const binIndex = Math.min(freqData.length - 1, Math.floor(i * 1.45));
+      const energy = freqData[binIndex] / 255;
+      target = Math.max(8, energy * (h - 10));
+    } else if (isPlaying) {
+      // Fallback smooth wave if Web Audio analyser is unavailable
+      target = 18 + Math.abs(Math.sin(vizTick * 2.2 + i * 0.4)) * 55;
     } else {
-      target = 8 + Math.sin(vizTick * 0.6 + i * 0.35) * 4;
+      target = 7 + Math.sin(vizTick * 0.7 + i * 0.35) * 3.5;
     }
 
-    // Smooth decay
-    barHeights[i] += (target - barHeights[i]) * (isPlaying ? 0.32 : 0.12);
+    barHeights[i] += (target - barHeights[i]) * (isPlaying ? 0.38 : 0.12);
     if (barHeights[i] > peakCaps[i]) {
       peakCaps[i] = barHeights[i];
     } else {
-      peakCaps[i] = Math.max(barHeights[i], peakCaps[i] - 0.85);
+      peakCaps[i] = Math.max(barHeights[i], peakCaps[i] - 0.9);
     }
 
     const x = gap + i * (barW + gap);
@@ -369,22 +557,20 @@ function drawVisualizer() {
 
     for (let b = 0; b < blocks; b++) {
       const y = h - (b + 1) * (blockH + blockGap);
-      // Color palette: violet base -> cyan mid -> molten gold kintsugi peak
       if (b >= blocks - 2 && blocks > 5) {
-        ctx.fillStyle = "#ffe588";
+        ctx.fillStyle = "#fae08c";
       } else if (i % 5 === 0 || b > 5) {
-        ctx.fillStyle = "#f5c542";
+        ctx.fillStyle = "#f0c24b";
       } else if (i % 2 === 0) {
-        ctx.fillStyle = "#38f6e8";
+        ctx.fillStyle = "#4de8dc";
       } else {
-        ctx.fillStyle = "#9d5cff";
+        ctx.fillStyle = "#a774ff";
       }
       ctx.fillRect(x, y, barW, blockH);
     }
 
-    // Gold peak cap
     const capY = Math.max(2, h - peakCaps[i] - 4);
-    ctx.fillStyle = "#ffe588";
+    ctx.fillStyle = "#fae08c";
     ctx.fillRect(x, capY, barW, 3);
   }
 

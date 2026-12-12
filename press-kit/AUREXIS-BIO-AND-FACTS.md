@@ -45,13 +45,10 @@ Aurexis is transparently an **AI-generated virtual artist directed by a human cr
 
 ---
 
-## UPCOMING / PREVIEW TRACKLIST (*KINTSUGI 808 EP*)
+## OFFICIAL RELEASES (SINGLES)
 
-1. **GOLDEN FRACTURE (INTRO)** — 02:44 · 142 BPM · F# Minor
-2. **BITCRUSHED HEIRLOOM** — 03:12 · 148 BPM · D Minor
-3. **MINT CARTRIDGE TEARS** — 02:58 · 136 BPM · A Minor
-4. **404 PORCELAIN** — 03:21 · 150 BPM · C# Minor
-5. **SEAM OF LIGHT (OUTRO)** — 02:35 · 128 BPM · G Minor
+1. **MY ONLY PARTNER** — 04:08 · Glitch Trap / 808
+2. **WINTER STATIC** — 03:28 · Chiptune Trap / Static
 
 ---
 
@@ -61,7 +58,7 @@ Aurexis is transparently an **AI-generated virtual artist directed by a human cr
 - `AUREXIS-BIO-AND-FACTS.md` — Copy-paste press bios, credits & fact sheet
 - `artwork/aurexis-hero-key-art.jpg` — 16:9 promotional hero visual
 - `artwork/aurexis-character-sheet.jpg` — Official character turnaround sheet
-- `artwork/cover-kintsugi-808.jpg` — *KINTSUGI 808 EP* cover art (1:1)
-- `artwork/cover-bitcrushed-gold.jpg` — *BITCRUSHED HEIRLOOM* single art (1:1)
-- `artwork/cover-404-porcelain.jpg` — *404 PORCELAIN* single art (1:1)
+- `artwork/cover-my-only-partner.jpg` — *MY ONLY PARTNER* official single cover (1:1)
+- `artwork/cover-winter-static.jpg` — *WINTER STATIC* official single cover (1:1)
+- `artwork/concept-crt-fracture.jpg` — *CRT FRACTURE* visual study (1:1)
 - `artwork/aurexis-mark.svg` — Vector pixel-kintsugi emblem
