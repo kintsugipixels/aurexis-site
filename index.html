@@ -685,14 +685,13 @@
                   >
                     &#8595; DOWNLOAD EPK (.ZIP)
                   </a>
-                  <a
-                    href="press-kit/AUREXIS-ONE-SHEET.html"
-                    target="_blank"
-                    rel="noopener"
+                  <button
+                    id="openOneSheetBtn"
+                    type="button"
                     class="btn-arcade btn-outline"
                   >
                     OPEN ONE-SHEET
-                  </a>
+                  </button>
                 </div>
                 <p class="epk-footnote">
                   Includes printable one-sheet, copy-paste bios, AI disclosure, character sheet &amp; hi-res artwork.
@@ -789,6 +788,24 @@
       </div>
       <div class="lightbox-footer">
         <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- One-Sheet EPK Modal Popup -->
+  <div id="oneSheetModal" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="oneSheetModalTitle" hidden>
+    <div class="lightbox-backdrop" data-close-onesheet></div>
+    <div class="lightbox-dialog onesheet-dialog kintsugi-frame">
+      <div class="frame-header">
+        <span id="oneSheetModalTitle">EPK // OFFICIAL ONE-SHEET</span>
+        <div class="modal-header-actions">
+          <button id="oneSheetPrintBtn" class="btn-mini" type="button">PRINT / PDF</button>
+          <a href="press-kit/AUREXIS-ONE-SHEET.html" target="_blank" rel="noopener" class="btn-mini">NEW TAB &#8599;</a>
+          <button id="oneSheetCloseBtn" class="btn-mini" type="button" aria-label="Close one-sheet">ESC [X]</button>
+        </div>
+      </div>
+      <div class="onesheet-body">
+        <iframe id="oneSheetFrame" title="Aurexis Official Electronic Press Kit One-Sheet" loading="lazy"></iframe>
       </div>
     </div>
   </div>

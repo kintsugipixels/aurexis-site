@@ -23,6 +23,21 @@
 
     * { box-sizing: border-box; }
 
+    html {
+      scrollbar-width: thin;
+      scrollbar-color: #a68020 #181625;
+    }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #181625; }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #f0c24b, #a68020);
+      border: 2px solid #181625;
+    }
+
+    body.is-embedded { padding: 1.25rem; }
+    body.is-embedded .toolbar { display: none; }
+
     body {
       margin: 0;
       padding: 2rem 1rem 3rem;
@@ -356,5 +371,10 @@
       <span>&copy; 2026 AUREXIS</span>
     </footer>
   </article>
+  <script>
+    if (new URLSearchParams(window.location.search).get("embed") === "1") {
+      document.body.classList.add("is-embedded");
+    }
+  </script>
 </body>
 </html>

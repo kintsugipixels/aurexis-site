@@ -640,8 +640,53 @@ document.querySelectorAll(".gallery-card").forEach((card) => {
 
 lightboxClose.addEventListener("click", closeLightbox);
 lightbox.querySelector("[data-close-lightbox]").addEventListener("click", closeLightbox);
+
+/* =========================================================
+   One-Sheet EPK Modal Popup
+   ========================================================= */
+const openOneSheetBtn = document.getElementById("openOneSheetBtn");
+const oneSheetModal = document.getElementById("oneSheetModal");
+const oneSheetFrame = document.getElementById("oneSheetFrame");
+const oneSheetCloseBtn = document.getElementById("oneSheetCloseBtn");
+const oneSheetPrintBtn = document.getElementById("oneSheetPrintBtn");
+
+function openOneSheet() {
+  if (!oneSheetModal || !oneSheetFrame) return;
+  if (!oneSheetFrame.getAttribute("src")) {
+    oneSheetFrame.src = "press-kit/AUREXIS-ONE-SHEET.html?embed=1";
+  }
+  oneSheetModal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeOneSheet() {
+  if (!oneSheetModal) return;
+  oneSheetModal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+if (openOneSheetBtn) openOneSheetBtn.addEventListener("click", openOneSheet);
+if (oneSheetCloseBtn) oneSheetCloseBtn.addEventListener("click", closeOneSheet);
+if (oneSheetModal) {
+  const backdrop = oneSheetModal.querySelector("[data-close-onesheet]");
+  if (backdrop) backdrop.addEventListener("click", closeOneSheet);
+}
+if (oneSheetPrintBtn && oneSheetFrame) {
+  oneSheetPrintBtn.addEventListener("click", () => {
+    try {
+      oneSheetFrame.contentWindow.focus();
+      oneSheetFrame.contentWindow.print();
+    } catch {
+      window.open("press-kit/AUREXIS-ONE-SHEET.html", "_blank", "noopener");
+    }
+  });
+}
+
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
+  if (e.key === "Escape") {
+    if (!lightbox.hidden) closeLightbox();
+    if (oneSheetModal && !oneSheetModal.hidden) closeOneSheet();
+  }
 });
 
 /* =========================================================
