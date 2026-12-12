@@ -6,7 +6,7 @@
 **Artist Type:** AI-Synthesized Virtual Singer (Human-Directed Project)
 **Creator / Direction:** [Your Name / Alias]
 **Location:** [City, Country]
-**Website:** [https://yourdomain.com]
+**Website:** https://kintsugipixels.github.io/aurexis-site/
 **Press & Sync Contact:** [booking@yourdomain.com]
 
 ---
