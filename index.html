@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREXIS // 8-Bit Trap &amp; Glitch Kintsugi</title>
+  <meta name="description" content="Official music hub and press kit for Aurexis — AI singer crafting 8-bit trap and glitch trap mended in kintsugi gold." />
+  <meta name="theme-color" content="#151420" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AUREXIS // 8-Bit Trap &amp; Glitch Kintsugi" />
+  <meta property="og:description" content="Broken signal. Mended in gold. Official music hub, visuals, lore, and press kit for AI singer Aurexis." />
+  <meta property="og:image" content="assets/hero-aurexis.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AUREXIS // 8-Bit Trap &amp; Glitch Kintsugi" />
+  <meta name="twitter:description" content="Broken signal. Mended in gold. 8-bit trap &amp; glitch kintsugi by AI singer Aurexis." />
+  <meta name="twitter:image" content="assets/hero-aurexis.jpg" />
+
+  <!-- Google Fonts: Heavy Retro-Arcade + Crisp Terminal Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="crt-enabled">
+  <!-- Subtle CRT Scanline & Vignette Overlay -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Sticky Arcade HUD Navigation -->
+  <header class="site-header">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Aurexis Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+            <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="2" />
+            <path d="M5 19L10 13L13 15L19 5" stroke="#f5c542" stroke-width="2.2" />
+            <rect x="6" y="6" width="3" height="3" fill="#38f6e8" />
+            <rect x="15" y="15" width="3" height="3" fill="#9d5cff" />
+          </svg>
+        </span>
+        <span class="brand-text">AUREXIS</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#music">MUSIC</a>
+        <a href="#lore">LORE</a>
+        <a href="#visuals">VISUALS</a>
+        <a href="#creator">CREATOR</a>
+        <a href="#press">PRESS &amp; CONTACT</a>
+      </nav>
+
+      <div class="header-controls">
+        <span class="sys-badge" title="System status">
+          <span class="pulse-dot"></span>KINTSUGI_v8
+        </span>
+        <button id="crtToggle" class="btn-hud" type="button" aria-pressed="true" title="Toggle CRT scanlines">
+          CRT: ON
+        </button>
+        <button id="menuToggle" class="btn-hud mobile-only" type="button" aria-expanded="false" aria-controls="mobileNav">
+          MENU
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#music">01 // MUSIC</a>
+      <a href="#lore">02 // LORE</a>
+      <a href="#visuals">03 // VISUALS</a>
+      <a href="#creator">04 // CREATOR &amp; AI</a>
+      <a href="#press">05 // PRESS &amp; CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="arcade-tag">
+            <span class="tag-gold">CH-01</span>
+            <span>8-BIT TRAP // GLITCH KINTSUGI // AI VOCALIST</span>
+          </div>
+
+          <h1 class="hero-title glitch-text" data-text="AUREXIS">AUREXIS</h1>
+
+          <p class="hero-tagline">
+            BROKEN SIGNAL. <span class="text-gold">MENDED IN GOLD.</span>
+          </p>
+
+          <p class="hero-desc">
+            Born from corrupted arcade ROMs and heavy 808 fractures, Aurexis turns digital scars into gilded hooks. Bitcrushed chiptune melodies welded to subterranean trap drums — never patched over, always sealed in molten gold.
+          </p>
+
+          <div class="hero-actions">
+            <button id="heroPlayBtn" class="btn-arcade btn-gold" type="button">
+              <span class="btn-icon">&#9654;</span> PLAY LATEST
+            </button>
+            <a href="#press" class="btn-arcade btn-outline">
+              PRESS &amp; BOOKING
+            </a>
+          </div>
+
+          <div class="hero-telemetry">
+            <div class="telemetry-item">
+              <span class="telemetry-label">LATEST DROP</span>
+              <span class="telemetry-val text-gold">KINTSUGI 808 EP</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">SIGNAL</span>
+              <span class="telemetry-val text-cyan">8-BIT // 142 BPM</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">STATUS</span>
+              <span class="telemetry-val text-violet">OPEN FOR SYNC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="crt-frame kintsugi-frame">
+            <div class="frame-header">
+              <span>CAM_01 // AUREXIS_KEY_ART</span>
+              <span class="text-gold">REC &#9679;</span>
+            </div>
+            <div class="hero-image-wrap">
+              <img
+                src="assets/hero-aurexis.jpg"
+                alt="Aurexis — AI singer framed by obsidian fractures mended with glowing kintsugi gold seams and 8-bit waveforms"
+                class="hero-img"
+              />
+              <div class="kintsugi-corner-seam top-left" aria-hidden="true"></div>
+              <div class="kintsugi-corner-seam bottom-right" aria-hidden="true"></div>
+            </div>
+            <div class="frame-footer">
+              <span>BITDEPTH: 8-BIT</span>
+              <span class="text-cyan">SEAM: 24K_AU</span>
+              <span>FRAME: 60FPS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kintsugi Gold Fracture Divider -->
+    <div class="kintsugi-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 48" preserveAspectRatio="none">
+        <path class="crack-glow" d="M0 24 L180 24 L215 12 L250 32 L340 22 L410 28 L460 10 L515 36 L600 24 L690 26 L740 14 L795 34 L880 20 L950 28 L1010 14 L1065 26 L1200 24" />
+        <path class="crack-core" d="M0 24 L180 24 L215 12 L250 32 L340 22 L410 28 L460 10 L515 36 L600 24 L690 26 L740 14 L795 34 L880 20 L950 28 L1010 14 L1065 26 L1200 24" />
+        <path class="crack-branch" d="M215 12 L235 4 M460 10 L488 2 M515 36 L542 46 M795 34 L820 44" />
+      </svg>
+    </div>
+
+    <!-- ==================== MUSIC / PLAYER SECTION ==================== -->
+    <section id="music" class="section reveal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 // SOUND DECK</span>
+            <h2 class="section-title">DISCOGRAPHY &amp; PLAYER</h2>
+          </div>
+          <p class="section-note">
+            MOCK PREVIEW DECK &mdash; DROP REAL MP3/WAV FILES INTO <code>app.js</code> ANYTIME
+          </p>
+        </div>
+
+        <div class="player-shell kintsugi-frame">
+          <!-- Left: Now Playing Deck + Visualizer -->
+          <div class="player-deck">
+            <div class="deck-top">
+              <div class="cover-box">
+                <img id="playerCover" src="assets/cover-kintsugi-808.jpg" alt="Current track cover art" />
+                <div class="cover-badge" id="playerReleaseBadge">EP</div>
+              </div>
+
+              <div class="track-meta">
+                <span class="meta-status" id="playerStatus">STANDBY // PRESS PLAY</span>
+                <h3 class="track-title" id="playerTitle">GOLDEN FRACTURE (INTRO)</h3>
+                <p class="track-sub" id="playerAlbum">KINTSUGI 808 EP &bull; 142 BPM &bull; F# MINOR</p>
+                <div class="track-tags" id="playerTags">
+                  <span class="chip chip-gold">8-BIT TRAP</span>
+                  <span class="chip chip-cyan">GLITCH</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8-Bit Animated Canvas Visualizer -->
+            <div class="visualizer-wrap">
+              <canvas id="visualizerCanvas" width="600" height="110" aria-label="8-bit audio spectrum visualizer"></canvas>
+              <div class="visualizer-label">
+                <span>SPECTRUM // 8-BIT ANALYZER</span>
+                <span id="vizModeLabel">IDLE</span>
+              </div>
+            </div>
+
+            <!-- Gold Kintsugi Progress Bar -->
+            <div class="progress-area">
+              <span class="timecode" id="currentTime">00:00</span>
+              <div
+                id="progressBar"
+                class="progress-track"
+                role="slider"
+                tabindex="0"
+                aria-label="Track progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <div id="progressFill" class="progress-fill"></div>
+                <div id="progressKnob" class="progress-knob"></div>
+              </div>
+              <span class="timecode" id="totalTime">02:44</span>
+            </div>
+
+            <!-- Arcade Transport Controls -->
+            <div class="transport-row">
+              <div class="transport-main">
+                <button id="shuffleBtn" class="btn-ctrl" type="button" title="Shuffle" aria-pressed="false">SHF</button>
+                <button id="prevBtn" class="btn-ctrl" type="button" title="Previous track">&#9664;&#9664;</button>
+                <button id="playPauseBtn" class="btn-ctrl btn-play" type="button" aria-label="Play or pause">
+                  &#9654; PLAY
+                </button>
+                <button id="nextBtn" class="btn-ctrl" type="button" title="Next track">&#9654;&#9654;</button>
+                <button id="repeatBtn" class="btn-ctrl" type="button" title="Repeat track" aria-pressed="false">RPT</button>
+              </div>
+              <div class="deck-hint">
+                <span class="chip chip-violet">VISUAL PREVIEW MODE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Tracklist -->
+          <div class="playlist-panel">
+            <div class="playlist-head">
+              <span>TRACKLIST // 05 LOADED</span>
+              <span class="text-gold">KINTSUGI_808</span>
+            </div>
+            <ul id="trackList" class="track-list" role="listbox" aria-label="Aurexis tracklist">
+              <!-- Populated by app.js -->
+            </ul>
+          </div>
+        </div>
+
+        <!-- Streaming Platforms Bar -->
+        <div class="streaming-bar">
+          <span class="streaming-label">STREAM ON //</span>
+          <div class="streaming-links">
+            <a href="#press" class="platform-pill" data-toast="Spotify link placeholder — replace href in index.html">SPOTIFY</a>
+            <a href="#press" class="platform-pill" data-toast="Apple Music link placeholder — replace href in index.html">APPLE MUSIC</a>
+            <a href="#press" class="platform-pill" data-toast="YouTube link placeholder — replace href in index.html">YOUTUBE</a>
+            <a href="#press" class="platform-pill" data-toast="SoundCloud link placeholder — replace href in index.html">SOUNDCLOUD</a>
+            <a href="#press" class="platform-pill" data-toast="Suno link placeholder — replace href in index.html">SUNO</a>
+          </div>
+        </div>
+
+        <!-- Drop Alerts Fan Waitlist -->
+        <div class="drop-alert-bar kintsugi-frame">
+          <div class="drop-alert-copy">
+            <span class="drop-kicker text-gold">DROP ALERTS // FIRST RELEASE WAITLIST</span>
+            <p class="drop-desc">Get pinged the moment <strong>KINTSUGI 808 EP</strong> and real audio drops go live.</p>
+          </div>
+          <form id="dropAlertForm" class="drop-alert-form" novalidate>
+            <label for="dropEmail" class="sr-only">Email address for drop alerts</label>
+            <input id="dropEmail" name="dropEmail" type="email" placeholder="enter@your-email.com" required />
+            <button type="submit" class="btn-arcade btn-gold">NOTIFY ME</button>
+          </form>
+          <p id="dropAlertFeedback" class="drop-feedback" role="status" aria-live="polite" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kintsugi Gold Fracture Divider -->
+    <div class="kintsugi-divider flip" aria-hidden="true">
+      <svg viewBox="0 0 1200 48" preserveAspectRatio="none">
+        <path class="crack-glow" d="M0 24 L150 22 L230 36 L300 14 L420 26 L520 12 L590 34 L670 22 L760 30 L850 10 L930 34 L1040 20 L1200 24" />
+        <path class="crack-core" d="M0 24 L150 22 L230 36 L300 14 L420 26 L520 12 L590 34 L670 22 L760 30 L850 10 L930 34 L1040 20 L1200 24" />
+        <path class="crack-branch" d="M300 14 L322 3 M590 34 L615 45 M850 10 L875 2" />
+      </svg>
+    </div>
+
+    <!-- ==================== ABOUT / LORE SECTION ==================== -->
+    <section id="lore" class="section reveal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 // MEMORY ARCHIVE</span>
+            <h2 class="section-title">ABOUT &amp; LORE</h2>
+          </div>
+          <p class="section-note">PLACEHOLDER STORY &mdash; CUSTOMIZE IN <code>index.html</code></p>
+        </div>
+
+        <div class="lore-grid">
+          <!-- Interactive Lore Terminal -->
+          <div class="lore-terminal kintsugi-frame">
+            <div class="lore-tabs" role="tablist" aria-label="Lore chapters">
+              <button class="lore-tab active" role="tab" aria-selected="true" data-tab="origin" type="button">
+                01_ORIGIN
+              </button>
+              <button class="lore-tab" role="tab" aria-selected="false" data-tab="sonic" type="button">
+                02_SONIC_DNA
+              </button>
+              <button class="lore-tab" role="tab" aria-selected="false" data-tab="gear" type="button">
+                03_THE_GEAR
+              </button>
+            </div>
+
+            <div class="lore-body">
+              <div class="lore-panel active" id="tab-origin" role="tabpanel">
+                <h3 class="lore-heading">REASSEMBLED FROM CORRUPTED DATA</h3>
+                <p>
+                  Aurexis did not emerge from a clean studio render. She was assembled from discarded 8-bit sound chips, half-deleted vocal datasets, and corrupted late-night beat tapes &mdash; artifacts most systems would quarantine and erase.
+                </p>
+                <p>
+                  Guided by the philosophy of <strong class="text-gold">kintsugi</strong>, Aurexis refuses to hide her digital fractures. Every stutter, clipped transient, and bitcrushed artifact is highlighted with molten gold &mdash; turning imperfection into signature armor.
+                </p>
+                <blockquote class="lore-quote">
+                  &ldquo;DON&rsquo;T PATCH THE GLITCH. GILD IT.&rdquo;
+                </blockquote>
+              </div>
+
+              <div class="lore-panel" id="tab-sonic" role="tabpanel" hidden>
+                <h3 class="lore-heading">8-BIT TRAP MEETS SUB-BASS ARCHITECTURE</h3>
+                <p>
+                  Aurexis&rsquo;s sound collides nostalgic Game Boy pulse waves and shimmering arpeggios against thunderous, distorted trap 808s and razor-sharp hi-hat rolls.
+                </p>
+                <p>
+                  Her vocal delivery flips effortlessly between hypnotic melodic hooks and staccato glitch-chopped cadences &mdash; engineered for late-night headphone sessions, gaming montages, and high-voltage live visual sets.
+                </p>
+                <div class="lore-metrics">
+                  <div class="metric-box">
+                    <span class="metric-key">PRIMARY GENRE</span>
+                    <span class="metric-val text-gold">8-BIT / GLITCH TRAP</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-key">TEMPO RANGE</span>
+                    <span class="metric-val text-cyan">128 &ndash; 154 BPM</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lore-panel" id="tab-gear" role="tabpanel" hidden>
+                <h3 class="lore-heading">SIGNATURE ARTIFACTS</h3>
+                <ul class="gear-list">
+                  <li>
+                    <span class="text-cyan">MINT CHIPTUNE CONSOLE:</span>
+                    A translucent retro handheld clipped to her utility belt, running custom LSDJ-style lead patches and fractured sample loops.
+                  </li>
+                  <li>
+                    <span class="text-violet">NEON-PIPED TECH BOMBER:</span>
+                    Reinforced dark obsidian jacket wired with glitch-reactive purple &amp; cyan accents and pixel note insignia.
+                  </li>
+                  <li>
+                    <span class="text-gold">24K SEAM PROTOCOL:</span>
+                    Every audio drop and visual frame carries golden fracture geometry &mdash; the mark of a signal broken and rebuilt stronger.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Character Dossier Card -->
+          <aside class="dossier-card kintsugi-frame">
+            <div class="frame-header">
+              <span>ENTITY_DOSSIER</span>
+              <span class="text-gold">ID #AUR-08</span>
+            </div>
+            <div class="dossier-content">
+              <div class="dossier-row">
+                <span class="d-key">DESIGNATION</span>
+                <span class="d-val">AUREXIS</span>
+              </div>
+              <div class="dossier-row">
+                <span class="d-key">CLASS</span>
+                <span class="d-val text-gold">AI SINGER // PRODUCER</span>
+              </div>
+              <div class="dossier-row">
+                <span class="d-key">SOUND</span>
+                <span class="d-val text-cyan">8-BIT TRAP / GLITCH</span>
+              </div>
+              <div class="dossier-row">
+                <span class="d-key">ETHOS</span>
+                <span class="d-val text-gold">DIGITAL KINTSUGI</span>
+              </div>
+              <div class="dossier-row">
+                <span class="d-key">PALETTE</span>
+                <span class="d-val swatches">
+                  <span class="swatch" style="background:#07060a" title="Obsidian"></span>
+                  <span class="swatch" style="background:#f5c542" title="Kintsugi Gold"></span>
+                  <span class="swatch" style="background:#38f6e8" title="Mint Cyan"></span>
+                  <span class="swatch" style="background:#9d5cff" title="Glitch Violet"></span>
+                </span>
+              </div>
+              <div class="dossier-bars">
+                <div class="stat-bar">
+                  <div class="stat-label"><span>808 WEIGHT</span><span>96%</span></div>
+                  <div class="bar-bg"><div class="bar-fill fill-gold" style="width:96%"></div></div>
+                </div>
+                <div class="stat-bar">
+                  <div class="stat-label"><span>CHIPTUNE BITE</span><span>92%</span></div>
+                  <div class="bar-bg"><div class="bar-fill fill-cyan" style="width:92%"></div></div>
+                </div>
+                <div class="stat-bar">
+                  <div class="stat-label"><span>GLITCH FACTOR</span><span>88%</span></div>
+                  <div class="bar-bg"><div class="bar-fill fill-violet" style="width:88%"></div></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kintsugi Gold Fracture Divider -->
+    <div class="kintsugi-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 48" preserveAspectRatio="none">
+        <path class="crack-glow" d="M0 24 L210 26 L280 12 L345 36 L470 20 L560 30 L640 12 L720 34 L840 22 L920 14 L995 34 L1100 22 L1200 24" />
+        <path class="crack-core" d="M0 24 L210 26 L280 12 L345 36 L470 20 L560 30 L640 12 L720 34 L840 22 L920 14 L995 34 L1100 22 L1200 24" />
+        <path class="crack-branch" d="M280 12 L262 2 M640 12 L665 3 M995 34 L1020 45" />
+      </svg>
+    </div>
+
+    <!-- ==================== VISUALS / GALLERY SECTION ==================== -->
+    <section id="visuals" class="section reveal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 // VISUAL ARCHIVE</span>
+            <h2 class="section-title">CHARACTER &amp; ARTWORK</h2>
+          </div>
+          <p class="section-note">CLICK ANY FRAME TO INSPECT FULL RESOLUTION</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Featured Character Sheet -->
+          <figure class="gallery-card gallery-featured kintsugi-frame" data-lightbox-src="assets/character-sheet.jpg" data-lightbox-title="AUREXIS // OFFICIAL CHARACTER SHEET" data-lightbox-caption="Front, 3/4, and back turnaround featuring pixel hair clips, translucent mint chiptune handheld, and glitch-piped bomber jacket.">
+            <div class="gallery-img-wrap">
+              <img src="assets/character-sheet.jpg" alt="Aurexis official character turnaround sheet" loading="lazy" />
+              <span class="gallery-badge badge-gold">OFFICIAL CHARACTER SHEET</span>
+            </div>
+            <figcaption class="gallery-cap">
+              <span class="cap-title">TURNAROUND &amp; GEAR SPEC</span>
+              <span class="cap-meta">CONCEPT SHEET // 2026</span>
+            </figcaption>
+          </figure>
+
+          <!-- Key Visual -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/hero-aurexis.jpg" data-lightbox-title="KEY VISUAL // BROKEN SIGNAL, MENDED IN GOLD" data-lightbox-caption="Promotional hero visual blending obsidian kintsugi fractures with 8-bit waveform telemetry.">
+            <div class="gallery-img-wrap">
+              <img src="assets/hero-aurexis.jpg" alt="Aurexis kintsugi key visual" loading="lazy" />
+              <span class="gallery-badge badge-cyan">KEY VISUAL</span>
+            </div>
+            <figcaption class="gallery-cap">
+              <span class="cap-title">GOLDEN FRACTURE ERA</span>
+              <span class="cap-meta">PROMO ART</span>
+            </figcaption>
+          </figure>
+
+          <!-- EP Cover -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-kintsugi-808.jpg" data-lightbox-title="KINTSUGI 808 EP // COVER ART" data-lightbox-caption="Shattered obsidian cartridge and vinyl disc fused with molten gold seams.">
+            <div class="gallery-img-wrap">
+              <img src="assets/cover-kintsugi-808.jpg" alt="Kintsugi 808 EP cover art" loading="lazy" />
+              <span class="gallery-badge badge-gold">EP COVER</span>
+            </div>
+            <figcaption class="gallery-cap">
+              <span class="cap-title">KINTSUGI 808 EP</span>
+              <span class="cap-meta">RELEASE ART</span>
+            </figcaption>
+          </figure>
+
+          <!-- Single Cover 1 -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-bitcrushed-gold.jpg" data-lightbox-title="BITCRUSHED HEIRLOOM // SINGLE ART" data-lightbox-caption="Aurexis's signature mint chiptune handheld repaired with liquid gold veins.">
+            <div class="gallery-img-wrap">
+              <img src="assets/cover-bitcrushed-gold.jpg" alt="Bitcrushed Heirloom single cover art" loading="lazy" />
+              <span class="gallery-badge badge-violet">SINGLE ART</span>
+            </div>
+            <figcaption class="gallery-cap">
+              <span class="cap-title">BITCRUSHED HEIRLOOM</span>
+              <span class="cap-meta">SINGLE COVER</span>
+            </figcaption>
+          </figure>
+
+          <!-- Single Cover 2 -->
+          <figure class="gallery-card kintsugi-frame" data-lightbox-src="assets/cover-golden-fracture.jpg" data-lightbox-title="404 PORCELAIN // SINGLE ART" data-lightbox-caption="Cracked obsidian CRT display mended in molten gold, radiating an 8-bit waveform.">
+            <div class="gallery-img-wrap">
+              <img src="assets/cover-golden-fracture.jpg" alt="404 Porcelain single cover art" loading="lazy" />
+              <span class="gallery-badge badge-cyan">SINGLE ART</span>
+            </div>
+            <figcaption class="gallery-cap">
+              <span class="cap-title">404 PORCELAIN</span>
+              <span class="cap-meta">SINGLE COVER</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kintsugi Gold Fracture Divider -->
+    <div class="kintsugi-divider flip" aria-hidden="true">
+      <svg viewBox="0 0 1200 48" preserveAspectRatio="none">
+        <path class="crack-glow" d="M0 24 L170 22 L240 34 L320 12 L430 28 L530 14 L620 34 L730 22 L820 12 L910 34 L1030 20 L1200 24" />
+        <path class="crack-core" d="M0 24 L170 22 L240 34 L320 12 L430 28 L530 14 L620 34 L730 22 L820 12 L910 34 L1030 20 L1200 24" />
+        <path class="crack-branch" d="M320 12 L345 2 M620 34 L645 45 M820 12 L840 2" />
+      </svg>
+    </div>
+
+    <!-- ==================== CREATOR & AI DISCLOSURE SECTION ==================== -->
+    <section id="creator" class="section reveal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 // BEHIND THE SIGNAL</span>
+            <h2 class="section-title">CREATOR &amp; AI DISCLOSURE</h2>
+          </div>
+          <p class="section-note">HUMAN-DIRECTED PROJECT // TRANSPARENT BY DESIGN</p>
+        </div>
+
+        <div class="creator-grid">
+          <!-- Left: Human Creator Bio -->
+          <div class="creator-panel kintsugi-frame">
+            <div class="frame-header">
+              <span>THE_CREATOR // HUMAN ARCHITECT</span>
+              <span class="text-gold">PLACEHOLDER BIO</span>
+            </div>
+
+            <div class="creator-body">
+              <div class="creator-id-row">
+                <div class="creator-avatar" aria-hidden="true">
+                  <span>//</span>
+                </div>
+                <div>
+                  <h3 class="creator-name">[YOUR NAME / ALIAS]</h3>
+                  <p class="creator-role text-cyan">CREATOR &bull; CREATIVE DIRECTOR &bull; PRODUCER</p>
+                </div>
+              </div>
+
+              <p class="creator-copy">
+                Aurexis was created by <strong class="text-gold">[Your Name / Alias]</strong> as an experimental audiovisual project blending 8-bit chiptune nostalgia, glitch-trap drums, and the Japanese philosophy of kintsugi. Every track concept, lyric direction, visual sheet, and release arc is curated and directed by a human behind the console.
+              </p>
+
+              <div class="creator-tags">
+                <span class="chip chip-gold">CONCEPT &amp; LORE</span>
+                <span class="chip chip-cyan">LYRICS &amp; CURATION</span>
+                <span class="chip chip-violet">ART DIRECTION</span>
+              </div>
+
+              <div class="creator-links">
+                <a href="#press" class="btn-mini" data-toast="Creator portfolio placeholder — add your URL in index.html">PORTFOLIO</a>
+                <a href="#press" class="btn-mini" data-toast="Creator social placeholder — add your handle in index.html">SOCIALS</a>
+                <a href="#press" class="btn-mini" data-toast="Use the Direct Uplink form below to reach the creator">CONTACT CREATOR</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: AI Transparency & Credits -->
+          <div class="disclosure-panel kintsugi-frame">
+            <div class="frame-header">
+              <span>AI_DISCLOSURE // HOW IT&rsquo;S MADE</span>
+              <span class="text-cyan">OPEN_SEAMS</span>
+            </div>
+
+            <div class="disclosure-body">
+              <p class="disclosure-lead">
+                <strong>Aurexis is an AI-generated virtual singer.</strong> In the spirit of kintsugi, we don&rsquo;t hide the seams between human direction and generative tools &mdash; here is how the project is built:
+              </p>
+
+              <ul class="disclosure-list">
+                <li>
+                  <div class="disclosure-item-head">
+                    <span class="text-gold">AUDIO &amp; VOCALS</span>
+                    <span class="disclosure-badge">AI-SYNTHESIZED + CURATED</span>
+                  </div>
+                  <p>Vocals and instrumental stems are generated using AI music tools under human prompting, lyrical writing/editing, arrangement selection, and curation.</p>
+                </li>
+                <li>
+                  <div class="disclosure-item-head">
+                    <span class="text-cyan">VISUALS &amp; PERSONA</span>
+                    <span class="disclosure-badge">AI-ASSISTED + DIRECTED</span>
+                  </div>
+                  <p>Aurexis&rsquo;s character sheets, cover artwork, and promotional visuals are created with AI image generation guided by human art direction.</p>
+                </li>
+                <li>
+                  <div class="disclosure-item-head">
+                    <span class="text-violet">CREATIVE DIRECTION</span>
+                    <span class="disclosure-badge">100% HUMAN-LED</span>
+                  </div>
+                  <p>Concept, kintsugi identity, sonic curation, lore, and licensing/collaboration decisions are led directly by the creator.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kintsugi Gold Fracture Divider -->
+    <div class="kintsugi-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 48" preserveAspectRatio="none">
+        <path class="crack-glow" d="M0 24 L190 26 L260 12 L335 34 L455 20 L550 30 L630 14 L710 34 L830 22 L925 12 L1005 32 L1110 22 L1200 24" />
+        <path class="crack-core" d="M0 24 L190 26 L260 12 L335 34 L455 20 L550 30 L630 14 L710 34 L830 22 L925 12 L1005 32 L1110 22 L1200 24" />
+        <path class="crack-branch" d="M260 12 L242 2 M630 14 L655 3 M1005 32 L1028 44" />
+      </svg>
+    </div>
+
+    <!-- ==================== PRESS / EPK & CONTACT SECTION ==================== -->
+    <section id="press" class="section reveal-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 // INDUSTRY &amp; TRANSMISSIONS</span>
+            <h2 class="section-title">PRESS KIT &amp; CONTACT</h2>
+          </div>
+          <p class="section-note">FOR BOOKINGS, SYNC LICENSING, COLLABS &amp; PRESS</p>
+        </div>
+
+        <div class="press-grid">
+          <!-- Left: Industry EPK Panel -->
+          <div class="epk-panel kintsugi-frame">
+            <div class="frame-header">
+              <span>EPK // ELECTRONIC PRESS KIT</span>
+              <span class="text-gold">READY_FOR_SYNC</span>
+            </div>
+
+            <div class="epk-body">
+              <div class="epk-bio-box">
+                <div class="epk-bio-head">
+                  <span class="text-cyan">ONE-SHEET BIO</span>
+                  <button id="copyBioBtn" class="btn-mini" type="button">COPY BIO</button>
+                </div>
+                <p id="pressBioText">
+                  Aurexis is an AI vocalist and 8-bit trap artist whose work fuses chiptune nostalgia, glitch-trap percussion, and the Japanese art of kintsugi. Built around the ethos of mending broken digital signals in gold, Aurexis delivers high-impact tracks and cohesive retro-arcade visuals tailored for streaming, gaming, sync licensing, and virtual live sets.
+                </p>
+              </div>
+
+              <div class="epk-tags">
+                <span class="chip chip-gold">8-BIT TRAP</span>
+                <span class="chip chip-cyan">GLITCH TRAP</span>
+                <span class="chip chip-violet">AI-GENERATED ARTIST</span>
+                <span class="chip chip-gold">HUMAN-DIRECTED</span>
+                <span class="chip chip-cyan">SYNC READY</span>
+              </div>
+
+              <div class="epk-stats">
+                <div class="epk-stat">
+                  <span class="epk-num text-gold">05</span>
+                  <span class="epk-lbl">DEMO TRACKS</span>
+                </div>
+                <div class="epk-stat">
+                  <span class="epk-num text-cyan">4K</span>
+                  <span class="epk-lbl">VISUAL PACK</span>
+                </div>
+                <div class="epk-stat">
+                  <span class="epk-num text-violet">24H</span>
+                  <span class="epk-lbl">INQUIRY REPLY</span>
+                </div>
+              </div>
+
+              <div class="epk-actions">
+                <div class="epk-btn-row">
+                  <a
+                    id="downloadEpkBtn"
+                    href="assets/AUREXIS-EPK.zip"
+                    download="AUREXIS-EPK.zip"
+                    class="btn-arcade btn-gold"
+                  >
+                    &#8595; DOWNLOAD EPK (.ZIP)
+                  </a>
+                  <a
+                    href="press-kit/AUREXIS-ONE-SHEET.html"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn-arcade btn-outline"
+                  >
+                    OPEN ONE-SHEET
+                  </a>
+                </div>
+                <p class="epk-footnote">
+                  Includes printable one-sheet, copy-paste bios, AI disclosure, character sheet &amp; hi-res artwork.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact / Booking Form -->
+          <div class="contact-panel kintsugi-frame">
+            <div class="frame-header">
+              <span>DIRECT_UPLINK // SEND MESSAGE</span>
+              <span class="text-cyan">ENCRYPTED</span>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <label for="inquiryType">INQUIRY TYPE</label>
+                <select id="inquiryType" name="inquiryType" required>
+                  <option value="booking">BOOKING / VIRTUAL SHOW</option>
+                  <option value="sync">SYNC / GAME / BRAND LICENSING</option>
+                  <option value="collab">MUSIC / PRODUCER COLLAB</option>
+                  <option value="press">PRESS / INTERVIEW</option>
+                  <option value="fan">FAN TRANSMISSION</option>
+                </select>
+              </div>
+
+              <div class="form-split">
+                <div class="form-row">
+                  <label for="senderName">NAME / ORG</label>
+                  <input id="senderName" name="senderName" type="text" placeholder="e.g. Neon Pulse Records" required />
+                </div>
+                <div class="form-row">
+                  <label for="senderEmail">EMAIL</label>
+                  <input id="senderEmail" name="senderEmail" type="email" placeholder="you@domain.com" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="senderMessage">TRANSMISSION</label>
+                <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Tell us about your project, timeline, or idea..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-arcade btn-gold full-width">
+                TRANSMIT SIGNAL &#8594;
+              </button>
+
+              <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">AUREXIS</span>
+        <span class="footer-sub">8-BIT TRAP // GLITCH KINTSUGI</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#music">MUSIC</a>
+        <a href="#lore">LORE</a>
+        <a href="#visuals">VISUALS</a>
+        <a href="#creator">CREATOR</a>
+        <a href="#press">PRESS</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="#press" data-toast="Instagram placeholder — add your handle in index.html">IG</a>
+        <a href="#press" data-toast="TikTok placeholder — add your handle in index.html">TT</a>
+        <a href="#press" data-toast="X / Twitter placeholder — add your handle in index.html">X</a>
+        <a href="#press" data-toast="YouTube placeholder — add your channel in index.html">YT</a>
+        <a href="#press" data-toast="Discord placeholder — add your invite in index.html">DC</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 AUREXIS. ALL FRACTURES RESERVED.</span>
+      <span class="text-cyan">AI-SYNTHESIZED ARTIST // HUMAN-DIRECTED PROJECT</span>
+      <span class="text-gold">SIGNAL MENDED IN 24K GOLD</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Visuals -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog kintsugi-frame">
+      <div class="frame-header">
+        <span id="lightboxTitle">VISUAL_INSPECT</span>
+        <button id="lightboxClose" class="btn-mini" type="button" aria-label="Close lightbox">ESC [X]</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

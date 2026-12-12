@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREXIS // Official Electronic Press Kit (One-Sheet)</title>
+  <link rel="icon" type="image/svg+xml" href="artwork/aurexis-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #151420;
+      --surface: #1e1c2e;
+      --well: #181625;
+      --gold: #f0c24b;
+      --cyan: #4de8dc;
+      --violet: #a774ff;
+      --text: #eae4d8;
+      --muted: #b0a9c4;
+      --border: #3a3454;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Space Mono', monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.78rem;
+      padding: 0.55rem 1rem;
+      border: 2px solid var(--gold);
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-back {
+      background: var(--surface);
+      color: var(--gold);
+    }
+
+    .btn-print {
+      background: var(--gold);
+      color: #151420;
+      font-weight: 700;
+    }
+
+    .sheet {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      box-shadow: 0 0 0 2px #100f1a, 0 0 0 4px rgba(240, 194, 75, 0.28);
+      padding: 2rem;
+    }
+
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 2px solid var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .kicker {
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.72rem;
+      color: var(--cyan);
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    h1 {
+      font-family: 'Press Start 2P', monospace;
+      font-size: 1.9rem;
+      margin: 0 0 0.45rem;
+      color: var(--gold);
+    }
+
+    .tagline {
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.92rem;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .head-meta {
+      text-align: right;
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .hero-strip {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .img-card {
+      background: var(--well);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .img-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.88rem;
+      color: var(--gold);
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.35rem;
+      margin: 0 0 0.75rem;
+      letter-spacing: 0.06em;
+    }
+
+    p { margin: 0 0 0.85rem; }
+
+    .facts {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .facts li {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.35rem;
+    }
+
+    .facts span:first-child {
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    .swatches {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .swatch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.66rem;
+      padding: 0.25rem 0.5rem;
+      background: var(--well);
+      border: 1px solid var(--border);
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border: 1px solid rgba(255,255,255,0.35);
+    }
+
+    .disclosure-box {
+      background: var(--well);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--cyan);
+      padding: 0.9rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .track-mini {
+      background: var(--well);
+      border: 1px solid var(--border);
+      padding: 0.6rem;
+      font-size: 0.72rem;
+    }
+
+    .track-mini strong {
+      display: block;
+      font-family: 'Silkscreen', monospace;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+      font-size: 0.68rem;
+    }
+
+    .sheet-footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 2px solid var(--border);
+      font-family: 'Silkscreen', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .text-gold { color: var(--gold); }
+    .text-cyan { color: var(--cyan); }
+
+    @media (max-width: 760px) {
+      .hero-strip, .two-col, .tracks-grid { grid-template-columns: 1fr; }
+      .head-meta { text-align: left; }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #151420;
+        padding: 0;
+      }
+      .toolbar { display: none; }
+      .sheet {
+        background: #ffffff;
+        border: 1px solid #cccccc;
+        box-shadow: none;
+        padding: 1.25rem;
+        max-width: 100%;
+      }
+      h1, h2, .text-gold, .track-mini strong { color: #8c6200; }
+      .kicker, .text-cyan { color: #0b6e68; }
+      .muted, .head-meta, .facts span:first-child, .sheet-footer { color: #444; }
+      .disclosure-box, .track-mini, .swatch-pill {
+        background: #f6f6f8;
+        border-color: #d4d4dc;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="../index.html#press" class="btn-back">&larr; BACK TO AUREXIS SITE</a>
+    <button type="button" class="btn-print" onclick="window.print()">PRINT / SAVE AS PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header class="sheet-head">
+      <div>
+        <span class="kicker">OFFICIAL ELECTRONIC PRESS KIT // 2026</span>
+        <h1>AUREXIS</h1>
+        <p class="tagline">BROKEN SIGNAL. <span class="text-gold">MENDED IN GOLD.</span></p>
+      </div>
+      <div class="head-meta">
+        <div>8-BIT TRAP // GLITCH KINTSUGI</div>
+        <div class="text-cyan">AI-SYNTHESIZED ARTIST // HUMAN-DIRECTED</div>
+        <div>CONTACT: [booking@yourdomain.com]</div>
+      </div>
+    </header>
+
+    <section class="hero-strip">
+      <div class="img-card">
+        <img src="artwork/aurexis-hero-key-art.jpg" alt="Aurexis promotional hero key visual" />
+      </div>
+      <div class="img-card">
+        <img src="artwork/aurexis-character-sheet.jpg" alt="Aurexis official character sheet" />
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>ARTIST BIO</h2>
+        <p>
+          Born from corrupted arcade ROMs and subterranean 808 fractures, <strong>Aurexis</strong> is an AI-synthesized virtual singer and 8-bit trap project created and directed by <strong>[Your Name / Alias]</strong>.
+        </p>
+        <p>
+          Guided by the Japanese philosophy of <em>kintsugi</em> — repairing broken ceramic with molten gold — Aurexis treats digital glitches, bitcrushed artifacts, and vocal stutters as signature armor. Colliding nostalgic chiptune pulse waves with heavy trap percussion, Aurexis delivers a cohesive audiovisual identity built for streaming, gaming, sync licensing, and virtual live sets.
+        </p>
+
+        <div class="swatches">
+          <span class="swatch-pill"><span class="dot" style="background:#151420"></span>#151420 SLATE</span>
+          <span class="swatch-pill"><span class="dot" style="background:#f0c24b"></span>#F0C24B GOLD</span>
+          <span class="swatch-pill"><span class="dot" style="background:#4de8dc"></span>#4DE8DC CYAN</span>
+          <span class="swatch-pill"><span class="dot" style="background:#a774ff"></span>#A774FF VIOLET</span>
+        </div>
+      </div>
+
+      <div>
+        <h2>QUICK FACTS</h2>
+        <ul class="facts">
+          <li><span>GENRE</span><span>8-Bit / Glitch Trap</span></li>
+          <li><span>TEMPO</span><span>128 &ndash; 154 BPM</span></li>
+          <li><span>CREATOR</span><span>[Your Name / Alias]</span></li>
+          <li><span>FORMAT</span><span>Virtual / AI Artist</span></li>
+          <li><span>SYNC FIT</span><span>Gaming, Sci-Fi, Tech</span></li>
+          <li><span>RELEASE</span><span>KINTSUGI 808 EP</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="disclosure-box">
+      <h2>AI TRANSPARENCY &amp; HUMAN DIRECTION</h2>
+      <p style="margin:0;">
+        Aurexis is transparently an <strong>AI-generated virtual singer</strong> directed by a human creator. Vocals and audio stems are AI-synthesized under human prompting, lyrical writing/editing, and curation; character art and covers are AI-assisted under human art direction. Concept, lore, brand identity, and licensing are 100% human-led.
+      </p>
+    </section>
+
+    <section>
+      <h2>PREVIEW TRACKLIST // KINTSUGI 808 EP</h2>
+      <div class="tracks-grid">
+        <div class="track-mini"><strong>01 // INTRO</strong>Golden Fracture<br />02:44 &bull; 142 BPM</div>
+        <div class="track-mini"><strong>02 // SINGLE</strong>Bitcrushed Heirloom<br />03:12 &bull; 148 BPM</div>
+        <div class="track-mini"><strong>03 // EP</strong>Mint Cartridge Tears<br />02:58 &bull; 136 BPM</div>
+        <div class="track-mini"><strong>04 // SINGLE</strong>404 Porcelain<br />03:21 &bull; 150 BPM</div>
+        <div class="track-mini"><strong>05 // OUTRO</strong>Seam of Light<br />02:35 &bull; 128 BPM</div>
+      </div>
+    </section>
+
+    <footer class="sheet-footer">
+      <span>PRESS / BOOKING / SYNC: [booking@yourdomain.com]</span>
+      <span class="text-gold">WEB: [yourdomain.com]</span>
+      <span>&copy; 2026 AUREXIS</span>
+    </footer>
+  </article>
+</body>
+</html>
